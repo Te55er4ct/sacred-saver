@@ -2,7 +2,11 @@
 
 A dark, slow sacred-geometry screensaver for the COSMIC desktop on Pop!_OS
 (Wayland), with 11 scenes and a settings window. It is an independent project,
-not made or endorsed by System76.
+not made or endorsed by System76. It was built with AI assistance.
+
+![Preview of some of the scenes](docs/preview.gif)
+
+*Six of the 11 scenes, at full brightness (the default is much dimmer).*
 
 **Status: early (alpha).** It has been run on one computer: Pop!_OS 24.04,
 COSMIC 1.12.0, two monitors at 100% scale. Not yet tested: Pop!_OS 26.04,
@@ -33,6 +37,10 @@ For the current user, without `sudo`:
 It starts right away and again at each login. `bash install.sh remove`
 uninstalls it and keeps your settings.
 
+## If it gets stuck
+
+Press **Ctrl+Alt+F3**, log in, and run `pkill -x sacred-saver`.
+
 ## Use
 
 Open **Screensaver** from the app launcher to choose scenes, brightness and
@@ -46,6 +54,13 @@ These are installed in `~/.local/bin`.
 
 To use your own artwork, put a shader in
 `~/.local/share/sacred-saver/custom.glsl`. Start from `assets/sacred.glsl`.
+
+## Testing and feedback
+
+Reports are welcome, especially from Pop!_OS 26.04, scaled displays, several
+monitors, and after suspend or unplugging a monitor. Please open an issue and
+include the output of `~/.local/bin/sacred-saver check`, your Pop!_OS version,
+and what happened. This is a spare-time project, so fixes may be slow.
 
 ## License
 
