@@ -1,0 +1,35 @@
+[workspace]
+members = ["common", "settings"]
+# plain `cargo build` makes the screensaver only; the settings window is a much
+# bigger build: cargo build -p sacred-saver-settings
+default-members = [".", "common"]
+
+[workspace.package]
+version = "2.0.0-alpha.1"
+edition = "2024"
+license = "GPL-3.0-only"
+rust-version = "1.88"
+
+[package]
+name = "sacred-saver"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "A dark, slow sacred-geometry screensaver for the COSMIC desktop"
+publish = false
+
+[dependencies]
+glow = "0.18"
+khronos-egl = { version = "6", features = ["static", "1_5"] }
+libc = "0.2"
+sacred-saver-common = { path = "common" }
+wayland-backend = { version = "0.3", features = ["client_system"] }
+wayland-client = { version = "0.31", features = ["system"] }
+wayland-egl = "0.32"
+wayland-protocols = { version = "0.32", features = ["client", "staging"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+wayland-scanner = "0.31"
+
+[profile.release]
+lto = "thin"

@@ -1,0 +1,18 @@
+[package]
+name = "sacred-saver-settings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version = "1.93"
+description = "Settings window for Sacred Saver"
+publish = false
+
+[dependencies]
+png = "0.18"
+sacred-saver-common = { path = "../common" }
+
+[dependencies.libcosmic]
+git = "https://github.com/pop-os/libcosmic"
+rev = "ea55b4848667f4ade977f81b302cf72e6a99e9b4"
+default-features = false
+features = ["a11y", "dbus-config", "multi-window", "tokio", "wayland", "wgpu", "winit"]

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Screensaver
+GenericName=Screensaver Settings
+Comment=Choose scenes, brightness and timing for Sacred Saver
+Exec=sacred-saver-settings
+Icon=sacred-saver
+Terminal=false
+Categories=COSMIC;Settings;DesktopSettings;
+Keywords=COSMIC;Screensaver;Sacred;Geometry;Lock;Idle;
+StartupNotify=true
